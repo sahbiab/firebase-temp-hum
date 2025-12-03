@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1073799419559",
+    "project_id": "temp-esp32-19dfa",
+    "storage_bucket": "temp-esp32-19dfa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1073799419559:android:7d722b962920b4f85eed82",
+        "android_client_info": {
+          "package_name": "com.example.firebase_temp_hum"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAfPkcuK8iTFVhhQREmECTSSYApW9y8LTc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
